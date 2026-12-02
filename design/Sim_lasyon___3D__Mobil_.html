@@ -1,0 +1,275 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simülasyon &amp; 3D (Mobil) — Çalışma Portalı</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f0f73d0ef4a95359===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#047857',
+        'on-success': '#FFFFFF',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'info': '#0369A1',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0F2FE',
+        'on-info-container': '#075985',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DBE4FF',
+        'light-on-primary-container': '#001A5C',
+        'light-secondary': '#BA0035',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDADA',
+        'light-on-secondary-container': '#68001A',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCF',
+        'light-on-tertiary-container': '#5C1900',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FB',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FB',
+        'light-surface-dim': '#D8DADC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F6',
+        'light-surface-container': '#ECEEF0',
+        'light-surface-container-high': '#E6E8EA',
+        'light-surface-container-highest': '#E0E3E5',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EFF1F3',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#DBE4FF',
+        'dark-secondary': '#FFB3B6',
+        'dark-on-secondary': '#68001A',
+        'dark-secondary-container': '#920028',
+        'dark-on-secondary-container': '#FFDADA',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#832700',
+        'dark-on-tertiary-container': '#FFDBCF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101415',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#101415',
+        'dark-surface-dim': '#101415',
+        'dark-surface-bright': '#363A3B',
+        'dark-surface-container-lowest': '#0B0F10',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2C',
+        'dark-surface-container-highest': '#323537',
+        'dark-on-surface': '#E0E3E5',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E0E3E5',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bricolage Grotesque"', 'sans-serif'],
+        'headline': ['"Bricolage Grotesque"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '260ms',
+        'card-flip': '360ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'card-flip': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-flip': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen antialiased">
+  <div class="min-h-screen flex flex-col">
+    <header class="h-14 px-gutter-md bg-light-surface-container-lowest border-b border-light-surface-container flex items-center justify-between sticky top-0 z-30">
+      <a href="../ana-sayfa-mobile/AnaSayfaMobile.html" class="flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_stories</span>
+        </span>
+        <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Simülasyon &amp; 3D</span>
+      </a>
+      <button type="button" aria-label="Tema değiştir" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">dark_mode</span>
+      </button>
+    </header>
+
+    <main class="flex-1 px-gutter-md py-gutter-md pb-24 flex flex-col gap-gutter-md">
+      <div class="flex flex-col gap-1">
+        <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">3D Küre &amp; Dalga Modeli</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Çevrimdışı 3D tel kafes ve dalga simülatörü.</p>
+      </div>
+
+      <div class="bg-light-surface-container-lowest rounded-lg p-gutter-sm">
+        <div class="w-full h-56 rounded bg-dark-surface overflow-hidden">
+          <canvas id="simCanvasMob" class="w-full h-full block"></canvas>
+        </div>
+      </div>
+
+      <section class="bg-light-surface-container-lowest rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+        <label class="flex flex-col gap-1">
+          <span class="flex justify-between font-label text-label-md"><span>Dönüş Hızı</span><span id="vSpM" class="font-mono tabular-nums">1.0x</span></span>
+          <input id="sSpM" type="range" min="0" max="3" step="0.1" value="1.0" class="w-full accent-light-primary">
+        </label>
+        <label class="flex flex-col gap-1">
+          <span class="flex justify-between font-label text-label-md"><span>Dalga Frekansı</span><span id="vFrM" class="font-mono tabular-nums">2.0</span></span>
+          <input id="sFrM" type="range" min="0.5" max="5" step="0.5" value="2.0" class="w-full accent-light-primary">
+        </label>
+        <button type="button" class="w-full py-2.5 rounded-full bg-success text-on-success font-label text-label-md">Tamamlandı İşaretle (%100)</button>
+      </section>
+    </main>
+
+    <nav aria-label="Mobil alt gezinme" class="fixed bottom-0 inset-x-0 z-40 bg-light-surface-container-lowest border-t border-light-surface-container px-gutter-xs py-gutter-xs grid grid-cols-5">
+      <a href="../ana-sayfa-mobile/AnaSayfaMobile.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Ana Sayfa</span>
+      </a>
+      <a href="../ders-notlari-mobile/DersNotlariMobile.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Notlar</span>
+      </a>
+      <a href="../quizler-mobile/QuizlerMobile.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">quiz</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Quiz</span>
+      </a>
+      <a href="../ilerleme-mobile/IlerlemeMobile.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">analytics</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">İlerleme</span>
+      </a>
+      <a href="../modul-ekle-mobile/ModulEkleMobile.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add_circle</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Ekle</span>
+      </a>
+    </nav>
+  </div>
+  <script>
+    (function () {
+      var p = { speed: 1.0, freq: 2.0, amp: 32, scale: 1.0 };
+      var canvas = document.getElementById('simCanvasMob');
+      var ctx = canvas.getContext('2d');
+      var angle = 0;
+      function resize() {
+        var r = canvas.parentElement.getBoundingClientRect();
+        canvas.width = Math.max(220, Math.floor(r.width));
+        canvas.height = Math.max(180, Math.floor(r.height));
+      }
+      resize();
+      function loop() {
+        var w = canvas.width, h = canvas.height;
+        ctx.fillStyle = '#101415';
+        ctx.fillRect(0, 0, w, h);
+        ctx.strokeStyle = 'rgba(56,189,248,0.45)';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        for (var x = 0; x < w; x += 4) {
+          var y = h * 0.5 + Math.sin((x / w) * Math.PI * 2 * p.freq + angle * 2) * p.amp;
+          if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+        }
+        ctx.stroke();
+        var R = Math.min(w, h) * 0.28, cx = w * 0.5, cy = h * 0.5;
+        var cA = Math.cos(angle), sA = Math.sin(angle);
+        ctx.strokeStyle = 'rgba(183,196,255,0.85)';
+        ctx.lineWidth = 1.3;
+        for (var lat = -60; lat <= 60; lat += 30) {
+          var phi = lat * Math.PI / 180;
+          ctx.beginPath();
+          for (var lon = 0; lon <= 360; lon += 15) {
+            var th = lon * Math.PI / 180;
+            var x3 = R * Math.cos(phi) * Math.cos(th), y3 = R * Math.sin(phi), z3 = R * Math.cos(phi) * Math.sin(th);
+            var rx = x3 * cA - z3 * sA, rz = x3 * sA + z3 * cA;
+            var fov = 260 / (260 + rz + 90);
+            if (lon === 0) ctx.moveTo(cx + rx * fov, cy + y3 * fov); else ctx.lineTo(cx + rx * fov, cy + y3 * fov);
+          }
+          ctx.stroke();
+        }
+        angle += 0.014 * p.speed;
+        requestAnimationFrame(loop);
+      }
+      loop();
+      document.getElementById('sSpM').addEventListener('input', function (e) {
+        p.speed = parseFloat(e.target.value);
+        document.getElementById('vSpM').textContent = p.speed.toFixed(1) + 'x';
+      });
+      document.getElementById('sFrM').addEventListener('input', function (e) {
+        p.freq = parseFloat(e.target.value);
+        document.getElementById('vFrM').textContent = p.freq;
+      });
+    })();
+  </script>
+
+
+</body></html>
